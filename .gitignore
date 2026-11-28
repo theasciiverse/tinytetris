@@ -1,2 +1,5 @@
 tinytetris
 tinytetris-commented
+stage/
+dist/
+*.exe
