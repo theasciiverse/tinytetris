@@ -50,7 +50,7 @@ void set_piece(int x, int y, int r, int v) {
 }
 
 // move a piece from old (p*) coords to new
-int update_piece() {
+void update_piece() {
   set_piece(px, py, pr, 0);
   set_piece(px = x, py = y, pr = r, p + 1);
 }
@@ -65,10 +65,10 @@ void remove_line() {
     if (!c) {
       continue;
     }
-    for (int i = row - 1; i > 0; i--) {
-      memcpy(&board[i + 1][0], &board[i][0], 40);
+    for (int i = row - 1; i >= 0; i--) {
+      memcpy(&board[i + 1][0], &board[i][0], sizeof board[0]);
     }
-    memset(&board[0][0], 0, 10);
+    memset(&board[0][0], 0, sizeof board[0]);
     score++;
   }
 }
