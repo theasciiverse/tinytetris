@@ -54,3 +54,9 @@ the minified one shaped into the 80-column logo, is left as he wrote it.
   reads the well and its colours from the pane, finds the new piece's
   turn and column from the game's own block table, tries every placement
   and plays the best.
+- Windows ARM64 (aarch64-pc-windows-gnu) since v20211025-av.2: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in v20211025-av.2 are carried over unchanged from v20211025-av.1 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
